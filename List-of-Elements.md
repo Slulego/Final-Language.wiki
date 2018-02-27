@@ -2,7 +2,7 @@
 
 ## Overview
 
-Inside of any tag except for <script>, <javascript>, and <style>, use brackets to print a variable or the return of a function:
+Inside of any tag except for &lt;script&gt;, &lt;javascript&gt;, and &lt;style&gt;, use brackets to print a variable or the return of a function:
 
 ```xml
 <set $items=["A", "B", "C"] />
